@@ -1,6 +1,6 @@
 **Developer guide:**
 
-* [Namespaces](#integration-namespaces)
+* [Namespaces](/#integration-namespaces)
 * [Authorization](Authorization)
 * [Connection](Connection)
 * [Webhooks](Webhooks)
