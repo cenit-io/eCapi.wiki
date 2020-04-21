@@ -1,9 +1,6 @@
 ### Algorithm do_authorization_callback:
 
 Allow set the template parameters of the authorization from the callback params in a callback authorization.
-
-* **namespace**: "Ov2Anyone"
-* **name**: "do_authorization_callback"
     
 ### Definition:
 ```YAML
