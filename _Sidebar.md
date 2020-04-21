@@ -1,6 +1,7 @@
 **Developer guide:**
 
-* [Connection and Authorization](Connection-and-Authorization)
+* [Authorization](Authorization)
+* [Connection](Connection)
 * [Webhooks](Webhooks)
 * [Action algorithms](Action-algorithms)
 * [Parsers](Parsers-algorithms)
