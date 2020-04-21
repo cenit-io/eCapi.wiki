@@ -1,4 +1,4 @@
-### Algorithm do_authorization_callback:
+### Action algorithms do_authorization_callback:
 
 Allow set the template parameters of the authorization from the callback params in a callback authorization.
     
@@ -23,3 +23,7 @@ Allow set the template parameters of the authorization from the callback params 
   template_parameters['user_id'] = callback_params[:user_id]
   template_parameters['pwd'] = callback_params[:pwd]
 ```
+
+### See also:
+* [Authorization](Authorization)
+* [Action algorithms](Action-algorithms)
