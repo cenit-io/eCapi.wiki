@@ -1,4 +1,4 @@
-# Guide to create a new integration type
+# Guide to create a new available integration
 
 ## Previous requirements:
 
