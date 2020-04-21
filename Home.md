@@ -23,7 +23,7 @@ At the time of its use or execution, will be prioritized first the corresponding
 if it does not exist, then the one of the main namespace will be used.
 
 ### See also:
-* [Connection and Authorization](connection-and-authorization)
+* [Connection and Authorization](Connection-and-Authorization)
 * [Webhooks](Webhooks)
-* [Action algorithms](action-algorithms)
-* [Parsers](parsers-algorithms)
+* [Action algorithms](Action-algorithms)
+* [Parsers](Parsers-algorithms)
