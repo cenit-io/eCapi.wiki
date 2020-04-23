@@ -18,7 +18,7 @@ Allows submitting a request a request to the remote integration platform to publ
 #### Example:
 ```RUBY
 ns_omna = Cenit.namespace(:OMNAv2)
-ns_shopee = Cenit.namespace(:Ov2Shopee)
+ns_shopee = Cenit.namespace(:Ov2Anyone)
 
 integration = ns_omna.algorithm(:do_require_integration).run([integration_id])
 auth = integration.authorization

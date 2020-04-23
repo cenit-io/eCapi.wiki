@@ -1,11 +1,11 @@
 {
   available_channels: [
-    { name: 'Ov2ShopeeID', title: 'Shopee [ID]' },
-    { name: 'Ov2ShopeeMY', title: 'Shopee [MY]' },
-    { name: 'Ov2ShopeePH', title: 'Shopee [PH]' },
-    { name: 'Ov2ShopeeSG', title: 'Shopee [SG]' },
-    { name: 'Ov2ShopeeTH', title: 'Shopee [TH]' },
-    { name: 'Ov2ShopeeVN', title: 'Shopee [VN]' },
-    { name: 'Ov2ShopeeSB', title: 'Shopee [Sandbox]' }
+    { name: 'Ov2AnyoneID', title: 'Anyone [ID]' },
+    { name: 'Ov2AnyoneMY', title: 'Anyone [MY]' },
+    { name: 'Ov2AnyonePH', title: 'Anyone [PH]' },
+    { name: 'Ov2AnyoneSG', title: 'Anyone [SG]' },
+    { name: 'Ov2AnyoneTH', title: 'Anyone [TH]' },
+    { name: 'Ov2AnyoneVN', title: 'Anyone [VN]' },
+    { name: 'Ov2AnyoneSB', title: 'Anyone [Sandbox]' }
   ]
 }
