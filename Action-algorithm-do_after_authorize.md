@@ -4,13 +4,13 @@ Allows validate the authorization and start some processes after successful auth
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_after_authorize"
+    namespace: Ov2Anyone
+    name: do_after_authorize
     parameters:
-      - name: "integration_id"
+      - name: integration_id
         required: true
         
-      - name: "task"
+      - name: task
         required: true
         
 ```

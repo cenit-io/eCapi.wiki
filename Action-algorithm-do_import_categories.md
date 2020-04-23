@@ -4,13 +4,13 @@ Allows submitting a request to the remote integration platform to get and import
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_import_categories"
+    namespace: Ov2Anyone
+    name: do_import_categories
     parameters:
-      - name: "integration_id"
+      - name: integration_id
         required: true
         
-      - name: "task"
+      - name: task
         required: true
         
 ```

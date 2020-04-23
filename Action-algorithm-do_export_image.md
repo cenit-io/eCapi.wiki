@@ -4,13 +4,13 @@ Allows submitting a request a request to the remote integration platform to publ
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_export_image"
+    namespace: Ov2Anyone
+    name: do_export_image
     parameters:
-      - name: "url"
+      - name: url
         required: true
         
-      - name: "integration_id"
+      - name: integration_id
         required: true
         
 ```

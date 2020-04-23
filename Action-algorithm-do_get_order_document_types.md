@@ -4,8 +4,8 @@ Returns the possible types of order documents available.
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_get_order_document_types"
+    namespace: Ov2Anyone
+    name: do_get_order_document_types
     parameters:
 ```
 

@@ -4,19 +4,19 @@ Allows submitting a request to the remote integration platform to get and import
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_import_order"
+    namespace: Ov2Anyone
+    name: do_import_order
     parameters:
-      - name: "integration"
+      - name: integration
         required: true
         
-      - name: "number"
+      - name: number
         required: true
         
-      - name: "webhook"
+      - name: webhook
         required: true
         
-      - name: "task"
+      - name: task
         required: true
         
 ```

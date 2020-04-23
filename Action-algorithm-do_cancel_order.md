@@ -4,16 +4,16 @@ Allows submitting a request to the remote integration platform to cancel an orde
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_cancel_order"
+    namespace: Ov2Anyone
+    name: do_cancel_order
     parameters:
-      - name: "order"
+      - name: order
         required: true
         
-      - name: "webhook"
+      - name: webhook
         required: true
         
-      - name: "task"
+      - name: task
         required: true
         
 ```

@@ -1,0 +1,1 @@
+template_parameters['shop_id'] = callback_params[:shop_id]

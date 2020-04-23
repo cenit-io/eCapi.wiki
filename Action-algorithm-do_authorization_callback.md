@@ -4,13 +4,13 @@ Allows set the template parameters of the authorization from the callback params
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_authorization_callback"
+    namespace: Ov2Anyone
+    name: do_authorization_callback
     parameters:
-      - name: "callback_params"
+      - name: callback_params
         required: true
         
-      - name: "template_parameters"
+      - name: template_parameters
         required: true
         
 ```

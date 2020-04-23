@@ -4,13 +4,13 @@ Allows signing the parameters sent in the request for an authorization.
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_authorization_params_signer"
+    namespace: Ov2Anyone
+    name: do_authorization_params_signer
     parameters:
-      - name: "params"
+      - name: params
         required: true
         
-      - name: "template_params"
+      - name: template_params
         required: true
         
 ```

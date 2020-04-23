@@ -4,8 +4,8 @@ Returns the available integration settings with its available channels.
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_get_settings"
+    namespace: Ov2Anyone
+    name: do_get_settings
     parameters:
 ```
 

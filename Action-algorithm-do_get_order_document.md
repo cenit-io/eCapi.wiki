@@ -4,16 +4,16 @@ Allows submitting a request a request to the remote integration platform to get 
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_get_order_document"
+    namespace: Ov2Anyone
+    name: do_get_order_document
     parameters:
-      - name: "order"
+      - name: order
         required: true
         
-      - name: "doc_type"
+      - name: doc_type
         required: true
         
-      - name: "webhook"
+      - name: webhook
         required: true
         
 ```

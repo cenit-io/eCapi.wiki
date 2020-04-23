@@ -4,13 +4,13 @@ Allows submitting a request to the remote integration platform to get its metada
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_get_integration_metadata"
+    namespace: Ov2Anyone
+    name: do_get_integration_metadata
     parameters:
-      - name: "integration"
+      - name: integration
         required: true
         
-      - name: "webhook"
+      - name: webhook
         required: true
         
 ```

@@ -4,13 +4,13 @@ Allows submitting a request to the remote integration platform to remove a produ
     
 ### Definition:
 ```YAML
-    namespace: "Ov2Anyone"
-    name: "do_delete_remote_product"
+    namespace: Ov2Anyone
+    name: do_delete_remote_product
     parameters:
-      - name: "product"
+      - name: product
         required: true
         
-      - name: "task"
+      - name: task
         required: false
         
 ```
