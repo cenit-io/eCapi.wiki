@@ -1,6 +1,6 @@
 ### Action algorithm do_cancel_order
 
-Allows submitting a request to the remote integration platform to cancel an order.
+TODO: Description...
     
 ### Definition:
 ```YAML

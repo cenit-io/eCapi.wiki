@@ -1,6 +1,6 @@
 ### Action algorithm do_after_authorize
 
-Allows validate the authorization and start some processes after successful authorization.
+TODO: Description...
     
 ### Definition:
 ```YAML
@@ -42,7 +42,7 @@ begin
   end
 end
 
-# Add task to import some initial resources
+# Add task to import the initial resources
 begin
   join_group = "AFTER-AUTHORIZE-#{integration.id}"
 

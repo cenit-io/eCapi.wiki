@@ -1,6 +1,6 @@
 ### Action algorithm do_get_integration_metadata
 
-Allows submitting a request to the remote integration platform to get its metadata.
+TODO: Description...
     
 ### Definition:
 ```YAML
