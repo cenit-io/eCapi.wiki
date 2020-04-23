@@ -17,22 +17,22 @@ Allows validate the authorization and start some processes after successful auth
 
 #### Example:
 ```RUBY
-ns_shopee = Cenit.namespace(:Ov2Shopee)
 ns_omna = Cenit.namespace(:OMNAv2)
 
 do_notify = ns_omna.algorithm(:do_notify)
 do_asynchronous_task = ns_omna.algorithm(:do_asynchronous_task)
-integration = ns_omna.algorithm(:do_require_integration).run([integration_id])
+do_require_integration = ns_omna.algorithm(:do_require_integration)
+do_require_algorithm = ns_omna.algorithm(:do_require_algorithm)
+do_require_webhook = ns_omna.algorithm(:do_require_webhook)
+
+integration = do_require_integration.run([integration_id])
 
 # Validate authorization
 begin
-  conn = ns_omna.algorithm(:do_require_connection).run([integration.channel])
-
-  auth = integration.authorization
   integration_country = integration.channel.gsub(/^Ov2Shopee/, '')
 
-  webhook = ns_shopee.webhook(:get_integration_metadata)
-  response = webhook.with(conn).and(auth).submit!(body: '{}')
+  webhook = do_require_webhook.run([integration, :get_integration_metadata])
+  response = webhook.submit!(body: '{}')
   response = JSON.parse(response, symbolize_names: true)
 
   if integration_country != 'SB' && response[:country] != integration_country
@@ -41,10 +41,10 @@ begin
   end
 end
 
-join_group = "AFTER-AUTHORIZE-#{integration_id}"
+join_group = "AFTER-AUTHORIZE-#{integration.id}"
 
 do_notify.run(["Add task to import logistics from #{integration.name}@#{integration.channel} integration.", :info, task])
-action = ns_shopee.algorithm(:do_import_logistics)
+action = do_require_algorithm.run([integration, :do_import_logistics])
 message = {
   description: "Importing logistics from #{integration_id} integration",
   join_group: join_group,
@@ -53,7 +53,7 @@ message = {
 do_asynchronous_task.run([action, message, join_group])
 
 do_notify.run(["Add task to import categories from #{integration_id} integration.", :info, task])
-action = ns_shopee.algorithm(:do_import_categories)
+action = do_require_algorithm.run([integration, :do_import_categories])
 message = {
   description: "Importing product categories from #{integration_id} integration.",
   join_group: join_group,
