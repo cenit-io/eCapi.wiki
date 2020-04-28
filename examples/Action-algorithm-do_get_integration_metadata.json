@@ -1,0 +1,31 @@
+{
+  "id": "5e31f48b25d9855b8601904d",
+  "namespace": "Ov2Shopee",
+  "name": "do_get_integration_metadata",
+  "tags": "[]",
+  "description": "Allows submitting a request to the remote integration platform to get its metadata.",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5e31f48b25d9855b8601904c",
+    "namespace": "Ov2Shopee",
+    "name": "do_get_integration_metadata.rb",
+    "type": "ruby",
+    "code": "# Get metadata from the remote integration\r\nmetadata = begin\r\n  response = webhook.submit!(body: '{}')\r\n  response = JSON.parse(response, symbolize_names: true)\r\n\r\n  Cenit.fail(response[:msg] || response[:error]) if response[:error]\r\n\r\n  response\r\nend\r\n\r\nmetadata"
+  },
+  "parameters": [
+    {
+      "id": "5e9f662325d98549440052da",
+      "name": "integration",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5e9f662325d98549440052db",
+      "name": "webhook",
+      "many": false,
+      "required": true
+    }
+  ]
+}

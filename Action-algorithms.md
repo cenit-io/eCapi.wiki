@@ -2,23 +2,47 @@
 
 * [do_after_authorize](Action-algorithm-do_after_authorize): 
 
-  TODO: description...
+  Allows validate the authorization and start some processes after successful authorization.
+
+* [do_authorization_callback](Action-algorithm-do_authorization_callback): 
+
+  Allows set the template parameters of the authorization from the callback params in a callback authorization.
+
+* [do_authorization_params_signer](Action-algorithm-do_authorization_params_signer): 
+
+  Allows signing the parameters sent in the request for an authorization.
 
 * [do_cancel_order](Action-algorithm-do_cancel_order): 
 
-  TODO: description...
+  Allows submitting a request to the remote integration platform to cancel an order.
 
 * [do_delete_remote_product](Action-algorithm-do_delete_remote_product): 
 
-  TODO: description...
+  Allows submitting a request to the remote integration platform to remove a product.
 
 * [do_export_image](Action-algorithm-do_export_image): 
+
+  Allows submitting a request a request to the remote integration platform to publish an image.
+
+* [do_export_order](Action-algorithm-do_export_order): 
+
+  TODO: description...
+
+* [do_export_order_create](Action-algorithm-do_export_order_create): 
+
+  TODO: description...
+
+* [do_export_order_update](Action-algorithm-do_export_order_update): 
+
+  TODO: description...
+
+* [do_export_orders](Action-algorithm-do_export_orders): 
 
   TODO: description...
 
 * [do_get_integration_metadata](Action-algorithm-do_get_integration_metadata): 
 
-  TODO: description...
+  Allows submitting a request to the remote integration platform to get its metadata.
 
 * [do_get_order_document](Action-algorithm-do_get_order_document): 
 
@@ -31,10 +55,6 @@
 * [do_get_settings](Action-algorithm-do_get_settings): 
 
   Returns the available integration settings with its available channels.
-
-* [do_import_brands](Action-algorithm-do_import_brands): 
-
-  TODO: description...
 
 * [do_import_categories](Action-algorithm-do_import_categories): 
 

@@ -1,6 +1,6 @@
 ### Action algorithm do_delete_remote_product
 
-TODO: Description...
+Allows submitting a request to the remote integration platform to remove a product.
     
 ### Definition:
 ```YAML

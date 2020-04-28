@@ -1,0 +1,37 @@
+{
+  "id": "5d63ea6e25d98575c500d556",
+  "namespace": "Ov2Shopee",
+  "name": "do_delete_remote_product",
+  "tags": "[]",
+  "description": "Allows submitting a request to the remote integration platform to remove a product.",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5d63ea6e25d98575c500d555",
+    "namespace": "Ov2Shopee",
+    "name": "do_delete_remote_product.rb",
+    "type": "ruby",
+    "code": "response = webhook.submit!(template_parameters: { 'item_id' => product.remote_product_id })\r\nresponse = JSON.parse(response, symbolize_names: true)\r\n\r\nCenit.fail(response[:error]) if response[:error]\r\n\r\ntrue"
+  },
+  "parameters": [
+    {
+      "id": "5ea1e3ef25d9854944010082",
+      "name": "product",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5ea1e3ef25d9854944010083",
+      "name": "webhook",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5ea1e3ef25d9854944010084",
+      "name": "task",
+      "many": false,
+      "required": true
+    }
+  ]
+}

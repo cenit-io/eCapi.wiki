@@ -1,0 +1,17 @@
+{
+  "id": "5d015b8425d9857550007350",
+  "namespace": "Ov2Shopee",
+  "name": "do_get_order_document_types",
+  "tags": "[]",
+  "description": "Returns the possible types of order documents available.",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5d015b8425d985755000734f",
+    "namespace": "Ov2Shopee",
+    "name": "do_get_order_document_types.rb",
+    "type": "ruby",
+    "code": "[\r\n  { type: 'airwayBill', title: 'Airway Bill' }\r\n]"
+  }
+}

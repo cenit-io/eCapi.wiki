@@ -1,6 +1,6 @@
 ### Action algorithm do_after_authorize
 
-TODO: Description...
+Allows validate the authorization and start some processes after successful authorization.
     
 ### Definition:
 ```YAML

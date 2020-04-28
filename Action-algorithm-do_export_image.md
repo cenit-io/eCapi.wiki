@@ -1,6 +1,6 @@
 ### Action algorithm do_export_image
 
-TODO: Description...
+Allows submitting a request a request to the remote integration platform to publish an image.
     
 ### Definition:
 ```YAML

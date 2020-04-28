@@ -19,7 +19,10 @@ Allows set the template parameters of the authorization from the callback params
 ```RUBY
 # Set the template_parameters with callback parameters.
 
-template_parameters['shop_id'] = callback_params[:shop_id]
+template_parameters['tp1'] = callback_params[:cbp1]
+template_parameters['tp2'] = callback_params[:cbp2]
+# ...
+template_parameters['tpN'] = callback_params[:cbpN]
 ```
 
 ### See also:

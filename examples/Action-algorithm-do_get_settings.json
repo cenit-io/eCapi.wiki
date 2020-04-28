@@ -1,0 +1,17 @@
+{
+  "id": "5dd302ab25d9855c430910f5",
+  "namespace": "Ov2Shopee",
+  "name": "do_get_settings",
+  "tags": "[]",
+  "description": "Returns the available integration settings with its available channels.",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5dd302ab25d9855c430910f4",
+    "namespace": "Ov2Shopee",
+    "name": "do_get_settings.rb",
+    "type": "ruby",
+    "code": "{\r\n  available_channels: [\r\n    { name: 'Ov2ShopeeID', title: 'Shopee [ID]' },\r\n    { name: 'Ov2ShopeeMY', title: 'Shopee [MY]' },\r\n    { name: 'Ov2ShopeePH', title: 'Shopee [PH]' },\r\n    { name: 'Ov2ShopeeSG', title: 'Shopee [SG]' },\r\n    { name: 'Ov2ShopeeTH', title: 'Shopee [TH]' },\r\n    { name: 'Ov2ShopeeVN', title: 'Shopee [VN]' },\r\n    { name: 'Ov2ShopeeSB', title: 'Shopee [Sandbox]' }\r\n  ]\r\n}"
+  }
+}

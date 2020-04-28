@@ -1,0 +1,54 @@
+{
+  "id": "5e56deb025d98519d41116c5",
+  "namespace": "Ov2Shipstation",
+  "name": "do_export_order_update",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5e56deb025d98519d41116c4",
+    "namespace": "Ov2Shipstation",
+    "name": "do_export_order_update.rb",
+    "type": "ruby",
+    "code": "# Update order in the remote integration\r\norder = begin\r\n  body = error = nil\r\n\r\n  data[:orderKey] ||= order_exported.exported_id.split(/\\|/).last\r\n  webhook.submit!(body: data.to_json) do |response|\r\n    if response.code !~ /^2\\d\\d$/\r\n      error = \"[#{response.code}] - #{response.body}\"\r\n    else\r\n      body = JSON.parse(response.body, symbolize_names: true)\r\n    end\r\n  end\r\n\r\n  Cenit.fail(error) unless error.nil?\r\n\r\n  body\r\nend\r\n\r\nnil"
+  },
+  "parameters": [
+    {
+      "id": "5e5d67ff25d9857b0705fa85",
+      "name": "data",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5e5d67ff25d9857b0705fa86",
+      "name": "target_integration",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5e5d67ff25d9857b0705fa87",
+      "name": "webhook",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5e5d67ff25d9857b0705fa88",
+      "name": "order_exported",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5e5d67ff25d9857b0705fa89",
+      "name": "task",
+      "many": false,
+      "required": true
+    }
+  ],
+  "call_links": [
+    {
+      "id": "5e5d67ff25d9857b0705fa8a",
+      "name": "source"
+    }
+  ]
+}

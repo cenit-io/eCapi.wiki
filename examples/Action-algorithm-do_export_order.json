@@ -1,0 +1,36 @@
+{
+  "id": "5e160b7a25d985036f02f13c",
+  "namespace": "Ov2Shipstation",
+  "name": "do_export_order",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5e160b7a25d985036f02f13b",
+    "namespace": "Ov2Shipstation",
+    "name": "do_export_order.rb",
+    "type": "ruby",
+    "code": "Cenit.namespace(:OMNAv2).algorithm(:do_export_order).run([source, target_integration_id, task])"
+  },
+  "parameters": [
+    {
+      "id": "5e58380125d98519eb13bcbe",
+      "name": "source",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5e58380125d98519eb13bcbf",
+      "name": "target_integration_id",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5e58380125d98519eb13bcc0",
+      "name": "task",
+      "many": false,
+      "required": true
+    }
+  ]
+}
