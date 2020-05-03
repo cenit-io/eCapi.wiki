@@ -5,4 +5,4 @@
 * [Connection](Connection)
 * [Webhooks](Webhooks)
 * [Action algorithms](Action-algorithms)
-* [Parsers](Parsers-algorithms)
+* [Parser algorithms](Parsers-algorithms)

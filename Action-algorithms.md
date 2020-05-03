@@ -32,6 +32,14 @@
 
   > Allows submitting a request to the remote integration platform to update an order.
 
+* [do_export_product_create](Action-algorithm-do_export_product_create): 
+
+  > Allows submitting a request to the remote integration platform to create a product.
+
+* [do_export_product_update](Action-algorithm-do_export_product_update): 
+
+  > Allows submitting a request to the remote integration platform to update a product.
+
 * [do_get_integration_metadata](Action-algorithm-do_get_integration_metadata): 
 
   > Allows submitting a request to the remote integration platform to get its metadata.
