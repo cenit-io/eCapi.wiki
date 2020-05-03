@@ -1,6 +1,6 @@
 ### Action algorithm do_export_order_create
 
-TODO: Description...
+Allows submitting a request to the remote integration platform to create an order.
     
 ### Definition:
 ```YAML
@@ -25,23 +25,16 @@ TODO: Description...
 ```RUBY
 # Put order to the remote integration
 order = begin
-  body = error = nil
+  response = webhook.submit!(body: { 'order' => data }.to_json)
+  response = JSON.parse(response, symbolize_names: true)
 
-  webhook.submit!(body: data.to_json) do |response|
-    if response.code !~ /^2\d\d$/
-      error = "[#{response.code}] - #{response.body}"
-    else
-      body = JSON.parse(response.body, symbolize_names: true)
-    end
-  end
+  Cenit.fail(response[:errors]) if response[:errors]
 
-  Cenit.fail(error) unless error.nil?
-
-  body
+  response[:order]
 end
 
 # Returns data to create order exported record.
-{ exported_id: "#{order[:orderId]}|#{order[:orderKey]}", exported_number: order[:orderNumber] }
+{ exported_id: order[:id], exported_number: order[:order_number] }
 ```
 
 ### See also:

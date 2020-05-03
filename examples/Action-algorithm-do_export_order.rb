@@ -1,1 +1,0 @@
-Cenit.namespace(:OMNAv2).algorithm(:do_export_order).run([source, target_integration_id, task])

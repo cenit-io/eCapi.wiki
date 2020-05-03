@@ -1,54 +1,49 @@
 {
-  "id": "5e56deb025d98519d41116c5",
-  "namespace": "Ov2Shipstation",
+  "id": "5e56c5b925d98519fb0187eb",
+  "namespace": "Ov2Shopify",
   "name": "do_export_order_update",
   "tags": "[]",
+  "description": "Allows submitting a request to the remote integration platform to update an order.",
   "store_output": false,
   "validate_output": false,
   "language": "ruby",
   "snippet": {
-    "id": "5e56deb025d98519d41116c4",
-    "namespace": "Ov2Shipstation",
+    "id": "5e56c5b925d98519fb0187ea",
+    "namespace": "Ov2Shopify",
     "name": "do_export_order_update.rb",
     "type": "ruby",
-    "code": "# Update order in the remote integration\r\norder = begin\r\n  body = error = nil\r\n\r\n  data[:orderKey] ||= order_exported.exported_id.split(/\\|/).last\r\n  webhook.submit!(body: data.to_json) do |response|\r\n    if response.code !~ /^2\\d\\d$/\r\n      error = \"[#{response.code}] - #{response.body}\"\r\n    else\r\n      body = JSON.parse(response.body, symbolize_names: true)\r\n    end\r\n  end\r\n\r\n  Cenit.fail(error) unless error.nil?\r\n\r\n  body\r\nend\r\n\r\nnil"
+    "code": "# Update order in the remote integration\r\ndata = { 'order' => data }\r\ntps = { 'order_id' => order_exported.exported_id }\r\n\r\nresponse = webhook.submit!(body: data.to_json, template_parameters: tps)\r\nresponse = JSON.parse(response, symbolize_names: true)\r\n\r\nCenit.fail(response[:errors]) if response[:errors]\r\n\r\nnil"
   },
   "parameters": [
     {
-      "id": "5e5d67ff25d9857b0705fa85",
+      "id": "5e5d67ff25d9857b0705fa7f",
       "name": "data",
       "many": false,
       "required": true
     },
     {
-      "id": "5e5d67ff25d9857b0705fa86",
+      "id": "5e5d67ff25d9857b0705fa80",
       "name": "target_integration",
       "many": false,
       "required": true
     },
     {
-      "id": "5e5d67ff25d9857b0705fa87",
+      "id": "5e5d67ff25d9857b0705fa81",
       "name": "webhook",
       "many": false,
       "required": true
     },
     {
-      "id": "5e5d67ff25d9857b0705fa88",
+      "id": "5e5d67ff25d9857b0705fa82",
       "name": "order_exported",
       "many": false,
       "required": true
     },
     {
-      "id": "5e5d67ff25d9857b0705fa89",
+      "id": "5e5d67ff25d9857b0705fa83",
       "name": "task",
       "many": false,
       "required": true
-    }
-  ],
-  "call_links": [
-    {
-      "id": "5e5d67ff25d9857b0705fa8a",
-      "name": "source"
     }
   ]
 }
