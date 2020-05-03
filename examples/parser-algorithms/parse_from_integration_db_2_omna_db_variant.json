@@ -1,0 +1,24 @@
+{
+  "id": "5db0ba1525d9857175010fa4",
+  "namespace": "Ov2Shopify",
+  "name": "parse_from_integration_db_2_omna_db_variant",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5db0ba1525d9857175010fa3",
+    "namespace": "Ov2Shopify",
+    "name": "parse_from_integration_db_2_omna_db_variant.rb",
+    "type": "ruby",
+    "code": "# Mapping variant from db record of Shopify channel to OMNAv2.\r\n\r\nparse_package_weight = Cenit.namespace(:OMNAv2).algorithm(:parse_from_integration_db_2_omna_db_package_weight)\r\n\r\ndata = source[:data]\r\n\r\n{\r\n  sku: data[:sku],\r\n  price: data[:price],\r\n  original_price: data[:compare_at_price] || data[:price],\r\n  quantity: data[:inventory_quantity],\r\n  package: {\r\n    weight: parse_package_weight.run([data[:weight], data[:weight_unit]]),\r\n    # height:   WITHOUT-SUPPORT-IN-THIS-INTEGRATION,\r\n    # length:   WITHOUT-SUPPORT-IN-THIS-INTEGRATION,\r\n    # width:    WITHOUT-SUPPORT-IN-THIS-INTEGRATION,\r\n    # content:  WITHOUT-SUPPORT-IN-THIS-INTEGRATION\r\n  }\r\n}"
+  },
+  "parameters": [
+    {
+      "id": "5db0ba1525d9857175010fa5",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

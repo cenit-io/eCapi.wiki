@@ -1,0 +1,24 @@
+{
+  "id": "5db0b12825d98571a300ed9f",
+  "namespace": "Ov2Shopify",
+  "name": "parse_from_api_response_2_integration_db_variant_images",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5db0b12825d98571a300ed9e",
+    "namespace": "Ov2Shopify",
+    "name": "parse_from_api_response_2_integration_db_variant_images.rb",
+    "type": "ruby",
+    "code": "[] # Shopify has no images directly on the variant"
+  },
+  "parameters": [
+    {
+      "id": "5db0b12825d98571a300eda0",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

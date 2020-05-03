@@ -1,0 +1,30 @@
+{
+  "id": "5e0380b525d98531c1190da0",
+  "namespace": "Ov2Shopify",
+  "name": "parse_from_integration_db_2_ecapi_response_product_properties",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5e0380b525d98531c1190d9f",
+    "namespace": "Ov2Shopify",
+    "name": "parse_from_integration_db_2_ecapi_response_product_properties.rb",
+    "type": "ruby",
+    "code": "properties = []\r\n\r\n# Set category property\r\nproperties << {\r\n  id: 'category_id',\r\n  label: 'Category (Product type)',\r\n  required: true,\r\n  read_only: false,\r\n  input_type: 'text',\r\n  options: [],\r\n  value: product.category_id\r\n}\r\n\r\nproperties << {\r\n  id: 'tags',\r\n  label: 'Tags',\r\n  required: false,\r\n  read_only: false,\r\n  input_type: 'text',\r\n  options: [],\r\n  value: product.data[:tags]\r\n}\r\n\r\n%w(1st 2nd 3rd).each_with_index do |name, idx|\r\n  option = product.data[:options].detect { |o| o[:position] == idx + 1 }\r\n  properties << {\r\n    id: \"option_#{idx + 1}_name\",\r\n    label: \"#{name} Option Name\",\r\n    start_section: \"#{name} Option\",\r\n    required: false,\r\n    read_only: false,\r\n    input_type: 'text',\r\n    options: [],\r\n    value: option.try { |o| o[:name] }\r\n  }\r\n  properties << {\r\n    id: \"option_#{idx + 1}_values\",\r\n    label: \"#{name} Option Values\",\r\n    required: false,\r\n    read_only: false,\r\n    input_type: 'tags',\r\n    options: [],\r\n    value: option.try { |o| o[:values] } || []\r\n  }\r\nend\r\n\r\nproperties"
+  },
+  "parameters": [
+    {
+      "id": "5e0380b525d98531c1190da1",
+      "name": "product",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5e0380b525d98531c1190da2",
+      "name": "properties_definition",
+      "many": false,
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "5db0a1ee25d9857180010193",
+  "namespace": "Ov2Shopify",
+  "name": "parse_from_api_response_2_integration_db_variants",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5db0a1ee25d9857180010192",
+    "namespace": "Ov2Shopify",
+    "name": "parse_from_api_response_2_integration_db_variants.rb",
+    "type": "ruby",
+    "code": "source[:variants].map do |variant|\r\n  {\r\n    remote_variant_id: variant[:id],\r\n    sku: variant[:sku],\r\n    data: variant.dup\r\n  }\r\nend"
+  },
+  "parameters": [
+    {
+      "id": "5db0a1ee25d9857180010194",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

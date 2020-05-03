@@ -1,0 +1,1 @@
+[] # Shopify has no images directly on the variant

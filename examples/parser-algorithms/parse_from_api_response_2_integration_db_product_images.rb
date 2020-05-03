@@ -1,0 +1,1 @@
+source[:images].select.map { |imag| { url: imag[:src] } }

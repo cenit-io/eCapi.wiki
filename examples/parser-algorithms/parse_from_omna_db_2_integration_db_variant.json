@@ -1,0 +1,30 @@
+{
+  "id": "5db1bb1b25d9857170001da7",
+  "namespace": "Ov2Shopify",
+  "name": "parse_from_omna_db_2_integration_db_variant",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5db1bb1b25d9857170001da6",
+    "namespace": "Ov2Shopify",
+    "name": "parse_from_omna_db_2_integration_db_variant.rb",
+    "type": "ruby",
+    "code": "# Mapping variant from db record of OMNAv2.\r\n\r\nvariant_in_omna = source\r\n\r\nprice = variant_in_omna[:price]\r\noriginal_price = variant_in_omna[:original_price]\r\n\r\n{\r\n  sku: target_sku,\r\n  price: price,\r\n  compare_at_price: original_price == price ? nil : original_price,\r\n  weight: variant_in_omna[:weight],\r\n  weight_unit: 'kg',\r\n  inventory_quantity: variant_in_omna[:quantity],\r\n}"
+  },
+  "parameters": [
+    {
+      "id": "5db1bb1b25d9857170001da8",
+      "name": "source",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5db1bb1b25d9857170001da9",
+      "name": "target_sku",
+      "many": false,
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "5eaac70af8cd180fd60137fa",
+  "namespace": "Ov2Shopify",
+  "name": "parse_from_api_request_2_integration_db_variant",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5eaac70af8cd180fd60137f9",
+    "namespace": "Ov2Shopify",
+    "name": "parse_from_api_request_2_integration_db_variant.rb",
+    "type": "ruby",
+    "code": "# Set the value of each property in the data structure of the variant record corresponding to the integration.\r\nnew_data[:properties].each do |property|\r\n  option = variant.product.data[:options].detect { |o| o[:id] == property[:id] }\r\n  variant_record.data[\"option#{option[:position]}\"] = property[:value]\r\nend"
+  },
+  "parameters": [
+    {
+      "id": "5eab0cecf8cd180fd3011557",
+      "name": "variant_record",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5eab0cecf8cd180fd3011558",
+      "name": "new_data",
+      "many": false,
+      "required": true
+    }
+  ]
+}

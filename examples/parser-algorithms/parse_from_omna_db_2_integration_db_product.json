@@ -1,0 +1,24 @@
+{
+  "id": "5db1ea5625d98571b4001b20",
+  "namespace": "Ov2Shopify",
+  "name": "parse_from_omna_db_2_integration_db_product",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5db1ea5625d98571b4001b1f",
+    "namespace": "Ov2Shopify",
+    "name": "parse_from_omna_db_2_integration_db_product.rb",
+    "type": "ruby",
+    "code": "# Mapping product from db record of OMNAv2.\r\n\r\nproduct_in_omna = source\r\n{\r\n  title: product_in_omna[:name],\r\n  body_html: product_in_omna[:description]\r\n}"
+  },
+  "parameters": [
+    {
+      "id": "5db1ea5625d98571b4001b21",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

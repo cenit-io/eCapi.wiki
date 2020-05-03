@@ -1,0 +1,24 @@
+{
+  "id": "5df0080625d9855c6506bd09",
+  "namespace": "Ov2Shopify",
+  "name": "parse_from_omna_db_2_api_request_order_line_items",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5df0080625d9855c6506bd08",
+    "namespace": "Ov2Shopify",
+    "name": "parse_from_omna_db_2_api_request_order_line_items.rb",
+    "type": "ruby",
+    "code": "source[:line_items].try(:map) do |item|\r\n  {\r\n    id: item[:id],\r\n    name: item[:name],\r\n    title: item[:name],\r\n    quantity: item[:quantity],\r\n    price: item[:price],\r\n    currency: source[:currency],\r\n    sku: item[:sku],\r\n    variant_id: item[:variation_id]\r\n  }\r\nend"
+  },
+  "parameters": [
+    {
+      "id": "5df0080625d9855c6506bd0a",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}
