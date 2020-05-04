@@ -1,0 +1,10 @@
+{
+  "id": "5de082a525d98522490212d6",
+  "authorization_handler": false,
+  "_type": "Setup::PlainWebhook",
+  "namespace": "Ov2Shopify",
+  "name": "cancel_order",
+  "path": "/orders/{{order_id}}/cancel.json",
+  "method": "post",
+  "description": "Cancel an order"
+}

@@ -1,0 +1,69 @@
+{
+  "id": "5dae0ce125d98539c4007b78",
+  "authorization_handler": false,
+  "_type": "Setup::PlainWebhook",
+  "namespace": "Ov2Shopify",
+  "name": "get_products",
+  "path": "/products.json",
+  "method": "get",
+  "description": "Returns the products list",
+  "parameters": [
+    {
+      "id": "5dae0ce125d98539c4007b77",
+      "key": "updated_at_min",
+      "value": "{{updated_at_min}}"
+    },
+    {
+      "id": "5dae0ce125d98539c4007b79",
+      "key": "updated_at_max",
+      "value": "{{updated_at_max}}"
+    },
+    {
+      "id": "5dae0ce125d98539c4007b7a",
+      "key": "limit",
+      "value": "{{limit}}"
+    },
+    {
+      "id": "5dae0ce125d98539c4007b7b",
+      "key": "created_at_min",
+      "value": "{{created_at_min}}"
+    },
+    {
+      "id": "5dae0ce125d98539c4007b7c",
+      "key": "published_status",
+      "value": "{{published_status}}"
+    },
+    {
+      "id": "5e432acc25d9854c16056e8e",
+      "key": "page_info",
+      "value": "{{page_info}}"
+    }
+  ],
+  "template_parameters": [
+    {
+      "id": "5dae0ce125d98539c4007b7d",
+      "key": "updated_at_min"
+    },
+    {
+      "id": "5dae0ce125d98539c4007b7e",
+      "key": "updated_at_max"
+    },
+    {
+      "id": "5dae0ce125d98539c4007b7f",
+      "key": "limit",
+      "value": "250"
+    },
+    {
+      "id": "5dae0ce125d98539c4007b80",
+      "key": "created_at_min"
+    },
+    {
+      "id": "5dae0ce125d98539c4007b81",
+      "key": "published_status"
+    },
+    {
+      "id": "5e432acc25d9854c16056e90",
+      "key": "page_info"
+    }
+  ]
+}

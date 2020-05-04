@@ -1,0 +1,16 @@
+{
+  "id": "5d76b7af25d9852a3f00b356",
+  "authorization_handler": false,
+  "_type": "Setup::PlainWebhook",
+  "namespace": "Ov2Shopify",
+  "name": "get_order",
+  "path": "/orders/{{order_id}}.json",
+  "method": "get",
+  "description": "Returns the order information",
+  "template_parameters": [
+    {
+      "id": "5d76b7af25d9852a3f00b357",
+      "key": "order_id"
+    }
+  ]
+}

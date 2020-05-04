@@ -1,5 +1,7 @@
 ### Action algorithms:
 
+TODO: General description ...
+
 * [do_after_authorize](Action-algorithm-do_after_authorize): 
 
   > Allows validate the authorization and start some processes after successful authorization.

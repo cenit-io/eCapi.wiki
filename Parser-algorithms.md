@@ -1,5 +1,7 @@
 ### Parser algorithms:
 
+TODO: General description ...
+
 * [parse_from_api_request_2_integration_db_product](Parser-algorithm-parse_from_api_request_2_integration_db_product): 
 
   > TODO: description...
