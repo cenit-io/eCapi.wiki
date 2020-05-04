@@ -4,37 +4,45 @@ TODO: General description ...
 
 * **cancel_order**: 
 
-  > Cancel an order
+  > TODO: Description...
 
-* **create_order**: 
+* **delete_product**: 
 
-  > Create an order
+  > TODO: Description...
 
-* **delete_order**: 
+* **get_brands**: 
 
-  > Delete an order
+  > TODO: Description...
+
+* **get_categories**: 
+
+  > TODO: Description...
 
 * **get_integration_metadata**: 
 
-  > Returns the shop metadata
+  > TODO: Description...
 
 * **get_order**: 
 
-  > Returns the order information
+  > TODO: Description...
+
+* **get_order_document**: 
+
+  > TODO: Description...
 
 * **get_orders**: 
 
-  > Returns the orders list
+  > TODO: Description...
 
 * **get_product**: 
 
-  > Returns the product information
+  > TODO: Description...
 
 * **get_products**: 
 
-  > Returns the products list
+  > TODO: Description...
 
-* **update_order**: 
+* **upload_image**: 
 
-  > Update an order
+  > TODO: Description...
 

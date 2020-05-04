@@ -1,10 +1,5 @@
 {
-  "id": "5e31fa1225d9855a8806e669",
-  "authorization_handler": false,
-  "_type": "Setup::PlainWebhook",
-  "namespace": "Ov2Shopify",
+  "namespace": "Ov2Lazada",
   "name": "get_integration_metadata",
-  "path": "/shop.json",
-  "method": "get",
-  "description": "Returns the shop metadata"
+  "description": "TODO: Description..."
 }
