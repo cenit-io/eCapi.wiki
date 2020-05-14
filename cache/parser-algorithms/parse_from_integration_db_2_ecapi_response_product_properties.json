@@ -1,0 +1,30 @@
+{
+  "id": "5d4d910625d9854ef300005b",
+  "namespace": "Ov2Shopee",
+  "name": "parse_from_integration_db_2_ecapi_response_product_properties",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5d657adc25d98575f101cb63",
+    "namespace": "Ov2Shopee",
+    "name": "parse_from_integration_db_2_ecapi_response_product_properties.rb",
+    "type": "ruby",
+    "code": "properties = []\r\n\r\nintegration = product.integration\r\nns_channel = Cenit.namespace(integration.channel)\r\ndt_category = ns_channel.data_type(:Category)\r\n\r\n# Set category property\r\nproperties << begin\r\n  record = product.category_id ? dt_category.where(id: product.category_id).first : nil\r\n\r\n  {\r\n    id: 'category_id',\r\n    label: 'Category',\r\n    required: true,\r\n    read_only: product.category_id.present?,\r\n    input_type: 'single_select_with_remote_options',\r\n    options: record ? [{ id: record.id, name: record.name }] : [],\r\n    options_service_path: \"/integrations/#{integration.id}/categories\",\r\n    value: product.category_id\r\n  }\r\nend\r\n\r\n# Set product properties from given definitions\r\nproperties_definition.each do |property|\r\n  product.data[:attributes] ||= []\r\n\r\n  attr = product.data[:attributes].detect { |a| a[:attribute_id].to_s == property.property_id }\r\n\r\n  properties << {\r\n    id: property.property_id,\r\n    label: property.label,\r\n    required: property.required,\r\n    read_only: false,\r\n    input_type: property.input_type,\r\n    options: property.options,\r\n    value: attr[:attribute_value]\r\n  }\r\nend\r\n\r\n# Set logistics properties\r\nproperties << begin\r\n  product.data[:logistics] ||= []\r\n\r\n  dy_logistic = Cenit.namespace(product.integration.channel).data_type(:Logistic)\r\n\r\n  {\r\n    id: \"logistics\",\r\n    label: 'Logistics',\r\n    required: true,\r\n    input_type: 'data_grid',\r\n    value: product.data[:logistics].map do |logistic|\r\n\r\n      fee_type = dy_logistic.where(logistic_id: logistic[:logistic_id]).first.try(:data).try { |data| data[:fee_type] }\r\n\r\n      {\r\n        id: logistic[:logistic_id].to_s,\r\n        label: logistic[:logistic_name],\r\n        required: true,\r\n        input_type: 'data_grid_row',\r\n        value: begin\r\n          row = []\r\n          row << {\r\n            id: \"shipping_fee\",\r\n            label: 'Shipping fee',\r\n            required: fee_type != 'CUSTOM_PRICE',\r\n            input_type: 'numeric',\r\n            value: logistic[:estimated_shipping_fee]\r\n          }\r\n\r\n          if fee_type == 'SIZE_SELECTION'\r\n            row << {\r\n              id: \"size_id\",\r\n              label: 'Size',\r\n              required: true,\r\n              input_type: 'single_select',\r\n              options: (logistic[:sizes] || []).map { |s| { key: s[:size_id], value: s[:size_id], label: s[:name] } },\r\n              value: logistic[:size_id]\r\n            }\r\n          end\r\n\r\n          row << {\r\n            id: \"is_free\",\r\n            label: 'Is free',\r\n            required: false,\r\n            input_type: 'numeric',\r\n            value: logistic[:is_free]\r\n          }\r\n\r\n          row\r\n        end\r\n      }\r\n    end\r\n  }\r\nend\r\n\r\nproperties"
+  },
+  "parameters": [
+    {
+      "id": "5d4d910625d9854ef300005c",
+      "name": "product",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5d4d99b425d9854e79000b0b",
+      "name": "properties_definition",
+      "many": false,
+      "required": true
+    }
+  ]
+}

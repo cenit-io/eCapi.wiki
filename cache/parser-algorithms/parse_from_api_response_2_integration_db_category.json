@@ -1,0 +1,21 @@
+{
+  "id": "5d64065525d98576060060e2",
+  "namespace": "Ov2Shopee",
+  "name": "parse_from_api_response_2_integration_db_category",
+  "language": "ruby",
+  "snippet": {
+    "id": "5d64065525d98576060060e3",
+    "namespace": "Ov2Shopee",
+    "name": "parse_from_api_response_2_integration_db_category.rb",
+    "type": "ruby",
+    "code": "{\r\n  id: source[:category_id],\r\n  name: source[:category_name]\r\n}"
+  },
+  "parameters": [
+    {
+      "id": "5d6406b225d9857606006146",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

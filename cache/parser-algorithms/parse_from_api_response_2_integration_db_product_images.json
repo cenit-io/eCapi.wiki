@@ -1,0 +1,24 @@
+{
+  "id": "5d65c1a825d9857601006c0b",
+  "namespace": "Ov2Shopee",
+  "name": "parse_from_api_response_2_integration_db_product_images",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5d65c1a825d9857601006c0a",
+    "namespace": "Ov2Shopee",
+    "name": "parse_from_api_response_2_integration_db_product_images.rb",
+    "type": "ruby",
+    "code": "source[:images].select.map { |url| { url: url } }"
+  },
+  "parameters": [
+    {
+      "id": "5d65c1a825d9857601006c0c",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "5e4aa67125d9854bef0fee3a",
+  "namespace": "Ov2Lazada",
+  "name": "parse_from_api_response_2_integration_db_brand",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5e4aa67125d9854bef0fee39",
+    "namespace": "Ov2Lazada",
+    "name": "parse_from_api_response_2_integration_db_brand.rb",
+    "type": "ruby",
+    "code": "{\r\n  id: source[:brand_id],\r\n  name: source[:name],\r\n  name_en: source[:name_en]\r\n}"
+  },
+  "parameters": [
+    {
+      "id": "5e4aa67125d9854bef0fee3b",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

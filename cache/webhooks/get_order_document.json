@@ -1,0 +1,22 @@
+{
+  "id": "5cfea01125d9854aff0258a2",
+  "authorization_handler": false,
+  "_type": "Setup::PlainWebhook",
+  "namespace": "Ov2Lazada",
+  "name": "get_order_document",
+  "path": "/order/document/get",
+  "method": "get",
+  "description": "Returns the order-related documents",
+  "parameters": [
+    {
+      "id": "5cfea01125d9854aff0258a1",
+      "key": "doc_type",
+      "value": "{{doc_type}}"
+    },
+    {
+      "id": "5cfea01125d9854aff0258a3",
+      "key": "order_item_ids",
+      "value": "{{order_item_ids}}"
+    }
+  ]
+}

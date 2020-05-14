@@ -1,0 +1,1 @@
+Allows submitting a request to the remote integration platform to create an order.

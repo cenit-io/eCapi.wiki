@@ -1,6 +1,6 @@
 ### Action algorithm do_import_brands
 
-TODO: Description...
+Allows submitting a request to the remote integration platform to get and import the product brands.
     
 ### Definition:
 ```YAML

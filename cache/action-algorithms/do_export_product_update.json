@@ -1,0 +1,48 @@
+{
+  "id": "5eaf0dbbf8cd180af400abcc",
+  "namespace": "Ov2Shopify",
+  "name": "do_export_product_update",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5eaf0dbbf8cd180af400abcb",
+    "namespace": "Ov2Shopify",
+    "name": "do_export_product_update.rb",
+    "type": "ruby",
+    "code": "# Update a product in the remote integration\r\ndata = { 'order' => data }\r\ntps = { 'order_id' => order_exported.exported_id }\r\n\r\nresponse = webhook.submit!(body: data.to_json, template_parameters: tps)\r\nresponse = JSON.parse(response, symbolize_names: true)\r\n\r\nCenit.fail(response[:errors]) if response[:errors]\r\n\r\nnil"
+  },
+  "parameters": [
+    {
+      "id": "5eaf0dbbf8cd180af400abcd",
+      "name": "data",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5eaf0dbbf8cd180af400abce",
+      "name": "target_integration",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5eaf0dbbf8cd180af400abcf",
+      "name": "webhook",
+      "many": false,
+      "required": true
+    },
+    {
+      "id": "5eaf0dbbf8cd180af400abd0",
+      "name": "task",
+      "many": false,
+      "required": true
+    }
+  ],
+  "call_links": [
+    {
+      "id": "5eaf0dbbf8cd180af400abd1",
+      "name": "order_exported"
+    }
+  ]
+}

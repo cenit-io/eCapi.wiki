@@ -1,0 +1,23 @@
+{
+  "id": "5cf9bc8525d98523f0033a2a",
+  "authorization_handler": false,
+  "_type": "Setup::PlainWebhook",
+  "namespace": "Ov2Lazada",
+  "name": "get_order",
+  "path": "/order/get",
+  "method": "get",
+  "description": "Returns the order information",
+  "parameters": [
+    {
+      "id": "5cf9bc8525d98523f0033a2b",
+      "key": "order_id",
+      "value": "{{order_id}}"
+    }
+  ],
+  "template_parameters": [
+    {
+      "id": "5cf9bc8525d98523f0033a2c",
+      "key": "order_id"
+    }
+  ]
+}

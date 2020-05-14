@@ -1,0 +1,32 @@
+{
+  "id": "5d1bb66525d985208a0578f9",
+  "authorization_handler": false,
+  "_type": "Setup::PlainWebhook",
+  "namespace": "Ov2Lazada",
+  "name": "get_product",
+  "path": "/product/item/get",
+  "method": "get",
+  "description": "Returns the product information",
+  "parameters": [
+    {
+      "id": "5d1bb66525d985208a0578f8",
+      "key": "product_id",
+      "value": "{{product_id}}"
+    },
+    {
+      "id": "5d1cb3cd25d985204300d329",
+      "key": "seller_sku",
+      "value": "{{seller_sku}}"
+    }
+  ],
+  "template_parameters": [
+    {
+      "id": "5d1bb66525d985208a0578fa",
+      "key": "product_id"
+    },
+    {
+      "id": "5d1cb3cd25d985204300d32a",
+      "key": "seller_sku"
+    }
+  ]
+}

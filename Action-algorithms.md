@@ -58,6 +58,10 @@ TODO: General description ...
 
   > Returns the available integration settings with its available channels.
 
+* [do_import_brands](Action-algorithm-do_import_brands): 
+
+  > Allows submitting a request to the remote integration platform to get and import the product brands.
+
 * [do_import_categories](Action-algorithm-do_import_categories): 
 
   > Allows submitting a request to the remote integration platform to get and import the product categories.

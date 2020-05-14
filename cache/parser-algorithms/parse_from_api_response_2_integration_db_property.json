@@ -1,0 +1,24 @@
+{
+  "id": "5e66c83b25d9853243025733",
+  "namespace": "Ov2Shopee",
+  "name": "parse_from_api_response_2_integration_db_property",
+  "tags": "[]",
+  "store_output": false,
+  "validate_output": false,
+  "language": "ruby",
+  "snippet": {
+    "id": "5e66c83b25d9853243025732",
+    "namespace": "Ov2Shopee",
+    "name": "parse_from_api_response_2_integration_db_property.rb",
+    "type": "ruby",
+    "code": "{\r\n  property_id: source[:attribute_id],\r\n  name: source[:attribute_name],\r\n  label: source[:attribute_name],\r\n  input_type: source[:input_type].underscore.to_sym,\r\n  required: source[:is_mandatory],\r\n  options: source[:options],\r\n  source: 'product'\r\n}"
+  },
+  "parameters": [
+    {
+      "id": "5e66c83b25d9853243025734",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

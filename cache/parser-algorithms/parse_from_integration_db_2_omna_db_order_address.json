@@ -1,0 +1,21 @@
+{
+  "id": "5d64065525d98576060060a9",
+  "namespace": "Ov2Shopee",
+  "name": "parse_from_integration_db_2_omna_db_order_address",
+  "language": "ruby",
+  "snippet": {
+    "id": "5d64065525d98576060060aa",
+    "namespace": "Ov2Shopee",
+    "name": "parse_from_integration_db_2_omna_db_order_address.rb",
+    "type": "ruby",
+    "code": "source ||= {}\r\n\r\n{\r\n  firs_tname: source[:name],\r\n  last_name: nil,\r\n  country: source[:country],\r\n  state: source[:state],\r\n  city: source[:city],\r\n  district: source[:district],\r\n  town: source[:town],\r\n  phone: source[:phone],\r\n  zip_code: source[:zipcode],\r\n  address: [source[:full_address]]\r\n}"
+  },
+  "parameters": [
+    {
+      "id": "5d6406b025d985760600611b",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

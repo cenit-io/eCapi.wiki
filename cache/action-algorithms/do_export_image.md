@@ -1,0 +1,1 @@
+Allows submitting a request a request to the remote integration platform to publish an image.

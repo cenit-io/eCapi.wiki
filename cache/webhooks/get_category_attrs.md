@@ -1,0 +1,1 @@
+Returns the definition of attributes of a given product category

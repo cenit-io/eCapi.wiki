@@ -1,0 +1,1 @@
+Allows set the template parameters of the authorization from the callback params in a callback authorization.

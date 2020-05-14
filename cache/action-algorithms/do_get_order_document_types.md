@@ -1,0 +1,1 @@
+Returns the possible types of order documents available.

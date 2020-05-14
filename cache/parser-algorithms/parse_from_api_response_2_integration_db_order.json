@@ -1,0 +1,21 @@
+{
+  "id": "5d64065525d98576060060b6",
+  "namespace": "Ov2Shopee",
+  "name": "parse_from_api_response_2_integration_db_order",
+  "language": "ruby",
+  "snippet": {
+    "id": "5d64065525d98576060060b7",
+    "namespace": "Ov2Shopee",
+    "name": "parse_from_api_response_2_integration_db_order.rb",
+    "type": "ruby",
+    "code": "{\n  number: source[:ordersn],\n  status: source[:order_status],\n}"
+  },
+  "parameters": [
+    {
+      "id": "5d6406b125d9857606006125",
+      "name": "source",
+      "many": false,
+      "required": true
+    }
+  ]
+}

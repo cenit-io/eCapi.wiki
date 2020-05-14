@@ -1,0 +1,32 @@
+{
+  "id": "5e47191925d9854bdc01665c",
+  "authorization_handler": false,
+  "_type": "Setup::PlainWebhook",
+  "namespace": "Ov2Lazada",
+  "name": "get_brands",
+  "path": "/brands/get",
+  "method": "get",
+  "description": "Returns the brands list",
+  "parameters": [
+    {
+      "id": "5e47191925d9854bdc01665b",
+      "key": "offset",
+      "value": "{{offset}}"
+    },
+    {
+      "id": "5e47191925d9854bdc01665d",
+      "key": "limit",
+      "value": "{{limit}}"
+    }
+  ],
+  "template_parameters": [
+    {
+      "id": "5e47191925d9854bdc01665e",
+      "key": "limit"
+    },
+    {
+      "id": "5e47191925d9854bdc01665f",
+      "key": "offset"
+    }
+  ]
+}
