@@ -21,7 +21,7 @@ orders, more = begin
   sn_list = response[:orders].map { |o| o[:ordersn] }
 
   if sn_list.any?
-    webhook = ns_shopee.webhook(:get_order)
+    webhook = ns_anyone.webhook(:get_order)
 
     data = { ordersn_list: sn_list }
     response = webhook.submit!(body: data.to_json)

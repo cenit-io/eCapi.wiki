@@ -4,45 +4,55 @@ TODO: General description ...
 
 * **cancel_order**: 
 
-  > TODO: Description...
+  > Cancel an order
 
 * **delete_product**: 
 
-  > TODO: Description...
+  > Delete a product
 
 * **get_brands**: 
 
-  > TODO: Description...
+  > Returns the brands list
 
 * **get_categories**: 
 
-  > TODO: Description...
+  > Returns the categories list
+
+* **get_category_attrs**: 
+
+  > Returns the definition of attributes of a given product category
 
 * **get_integration_metadata**: 
 
-  > TODO: Description...
+  > Returns the shop metadata
 
 * **get_order**: 
 
-  > TODO: Description...
+  > Returns the order information
 
 * **get_order_document**: 
 
-  > TODO: Description...
+  > Returns the order-related documents
+
+* **get_order_items**: 
+
+  > Returns the order items list
 
 * **get_orders**: 
 
-  > TODO: Description...
+  > Returns the orders list
 
 * **get_product**: 
 
-  > TODO: Description...
+  > Returns the product information
 
 * **get_products**: 
 
-  > TODO: Description...
+  > Returns the products list
 
 * **upload_image**: 
 
-  > TODO: Description...
+  > Migrate a single image from an external site to Lazada site.
+Allowed image formats are JPG and PNG.
+The maximum size of an image file is 1MB.
 

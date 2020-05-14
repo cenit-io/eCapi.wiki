@@ -1,5 +1,5 @@
 ns_omna = Cenit.namespace(:OMNAv2)
-ns_shopee = Cenit.namespace(:Ov2Anyone)
+ns_anyone = Cenit.namespace(:Ov2Anyone)
 
 integration = ns_omna.algorithm(:do_require_integration).run([integration_id])
 auth = integration.authorization
@@ -7,7 +7,7 @@ conn = ns_omna.algorithm(:do_require_connection).run([integration.channel])
 
 # Upload image to the remote integration
 url = begin
-  webhook = ns_shopee.webhook(:upload_image)
+  webhook = ns_anyone.webhook(:upload_image)
 
   data = [url]
 

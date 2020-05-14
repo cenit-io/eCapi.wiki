@@ -16,7 +16,7 @@ TODO: Description...
 ```RUBY
 # Mapping of an record of order of OMNAv2 for to be use in an API request for an integration of this channel.
 
-ns_sopify = Cenit.namespace(:Ov2Shopify)
+ns_sopify = Cenit.namespace(:Ov2Anyone)
 parse_address = ns_sopify.algorithm(:parse_from_omna_db_2_api_request_order_address)
 parse_line_items = ns_sopify.algorithm(:parse_from_omna_db_2_api_request_order_line_items)
 

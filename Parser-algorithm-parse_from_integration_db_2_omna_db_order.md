@@ -17,7 +17,7 @@ TODO: Description...
 # Mapping order from db record of Shopify channel to OMNAv2.
 
 data = source[:data]
-ns_sopify = Cenit.namespace(:Ov2Shopify)
+ns_sopify = Cenit.namespace(:Ov2Anyone)
 parse_line_items = ns_sopify.algorithm(:parse_from_integration_db_2_omna_db_order_line_items)
 parse_address = ns_sopify.algorithm(:parse_from_integration_db_2_omna_db_order_address)
 line_items = parse_line_items.run([data])
