@@ -1,1 +1,0 @@
-Allows submitting a request to the remote integration platform to get and import the products.

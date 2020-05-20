@@ -1,1 +1,0 @@
-Allows validate the authorization and start some processes after successful authorization.

@@ -1,1 +1,0 @@
-Allows signing the parameters sent in the request for an authorization.

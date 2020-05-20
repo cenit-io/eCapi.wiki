@@ -1,1 +1,0 @@
-Data structure to store the records of the product variants created or imported in OMNA.

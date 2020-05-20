@@ -1,1 +1,0 @@
-Data structure to store the records of the orders registered in OMAN.

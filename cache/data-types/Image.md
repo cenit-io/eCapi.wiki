@@ -1,1 +1,0 @@
-Data structure to store the records of the images of the products created or imported in OMNA.

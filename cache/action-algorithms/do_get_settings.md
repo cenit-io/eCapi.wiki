@@ -1,1 +1,0 @@
-Returns the available integration settings with its available channels.
